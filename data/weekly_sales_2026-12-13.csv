@@ -1,0 +1,141 @@
+bill_no,bill_date,order_type,item_name,qty,net_total,payment_mode,transaction_status
+B0073,2026-12-07,Dine In,Chicken Lollipop,1,320.0,UPI,Completed
+B0073,2026-12-07,Dine In,Chilli Paneer,2,560.0,UPI,Completed
+B0074,2026-12-07,Dine In,Chilli Chicken,1,300.0,UPI,Completed
+B0074,2026-12-07,Dine In,Chicken Lollipop,1,320.0,UPI,Completed
+B0075,2026-12-07,Zomato,Veg Hakka Noodles,1,240.0,Online App,Completed
+B0075,2026-12-07,Zomato,Veg Fried Rice,1,230.0,Online App,Completed
+B0076,2026-12-07,Take Away,Veg Fried Rice,1,230.0,UPI,Completed
+B0076,2026-12-07,Take Away,Schezwan Fried Rice,2,500.0,UPI,Completed
+B0077,2026-12-07,Take Away,Chilli Chicken,1,300.0,Card,Completed
+B0077,2026-12-07,Take Away,Chilli Paneer,2,560.0,Card,Completed
+B0078,2026-12-07,Swiggy,Chilli Paneer,1,280.0,Online App,Completed
+B0079,2026-12-07,Zomato,Veg Hakka Noodles,1,240.0,Online App,Completed
+B0080,2026-12-07,Dine In,Veg Hakka Noodles,2,480.0,Cash,Completed
+B0080,2026-12-07,Dine In,Chicken Lollipop,1,320.0,Cash,Completed
+B0080,2026-12-07,Dine In,Veg Fried Rice,2,460.0,Cash,Completed
+B0081,2026-12-07,Swiggy,Chicken Hakka Noodles,1,270.0,Online App,Completed
+B0082,2026-12-08,Swiggy,Crispy Corn,1,220.0,Online App,Completed
+B0082,2026-12-08,Swiggy,Chicken Hakka Noodles,1,270.0,Online App,Completed
+B0082,2026-12-08,Swiggy,Veg Fried Rice,1,230.0,Online App,Completed
+B0083,2026-12-08,Swiggy,Honey Chilli Potato,1,210.0,Online App,Completed
+B0083,2026-12-08,Swiggy,Fresh Lime Soda,1,90.0,Online App,Completed
+B0083,2026-12-08,Swiggy,Veg Fried Rice,2,460.0,Online App,Completed
+B0084,2026-12-08,Zomato,Veg Manchurian,1,230.0,Online App,Completed
+B0085,2026-12-08,Dine In,Schezwan Fried Rice,2,500.0,Cash,Completed
+B0085,2026-12-08,Dine In,Veg Fried Rice,1,230.0,Cash,Completed
+B0086,2026-12-08,Dine In,Chicken Lollipop,1,320.0,Cash,Completed
+B0087,2026-12-08,Dine In,Chilli Paneer,1,280.0,UPI,Completed
+B0087,2026-12-08,Dine In,Schezwan Fried Rice,2,500.0,UPI,Completed
+B0088,2026-12-09,Dine In,Chicken Manchurian Gravy,1,310.0,Cash,Completed
+B0089,2026-12-09,Dine In,Fresh Lime Soda,1,90.0,UPI,Completed
+B0089,2026-12-09,Dine In,Crispy Corn,1,220.0,UPI,Completed
+B0089,2026-12-09,Dine In,Veg Manchurian,2,460.0,UPI,Completed
+B0090,2026-12-09,Swiggy,Darsaan,1,180.0,Online App,Completed
+B0090,2026-12-09,Swiggy,Chicken Lollipop,1,320.0,Online App,Completed
+B0091,2026-12-09,Dine In,Veg Hakka Noodles,1,240.0,UPI,Cancelled
+B0091,2026-12-09,Dine In,Veg Manchurian,2,460.0,UPI,Cancelled
+B0092,2026-12-09,Swiggy,Chicken Manchurian Gravy,1,310.0,Online App,Completed
+B0093,2026-12-09,Dine In,Chilli Chicken,1,300.0,Card,Completed
+B0093,2026-12-09,Dine In,Veg Hakka Noodles,1,240.0,Card,Completed
+B0094,2026-12-09,Dine In,Chilli Chicken,1,300.0,UPI,Completed
+B0095,2026-12-09,Swiggy,Fresh Lime Soda,2,180.0,Online App,Completed
+B0095,2026-12-09,Swiggy,Veg Hakka Noodles,2,480.0,Online App,Completed
+B0096,2026-12-09,Swiggy,Chilli Paneer,2,560.0,Online App,Completed
+B0096,2026-12-09,Swiggy,Veg Hakka Noodles,1,240.0,Online App,Completed
+B0097,2026-12-09,Dine In,Hot and Sour Soup,1,160.0,UPI,Completed
+B0098,2026-12-10,Take Away,Chilli Paneer,1,280.0,Cash,Completed
+B0099,2026-12-10,Dine In,Veg Manchurian,1,230.0,Cash,Completed
+B0100,2026-12-10,Dine In,Chicken Lollipop,1,320.0,UPI,Completed
+B0101,2026-12-10,Dine In,Chilli Paneer,1,280.0,UPI,Completed
+B0101,2026-12-10,Dine In,Crispy Corn,1,220.0,UPI,Completed
+B0101,2026-12-10,Dine In,Veg Hakka Noodles,1,240.0,UPI,Completed
+B0102,2026-12-10,Zomato,Chicken Hakka Noodles,1,270.0,Online App,Completed
+B0102,2026-12-10,Zomato,Chilli Paneer,1,280.0,Online App,Completed
+B0103,2026-12-10,Zomato,Hot and Sour Soup,1,160.0,Online App,Cancelled
+B0104,2026-12-10,Swiggy,Chilli Chicken,1,300.0,Online App,Completed
+B0104,2026-12-10,Swiggy,Schezwan Fried Rice,2,500.0,Online App,Completed
+B0105,2026-12-10,Swiggy,Schezwan Fried Rice,2,500.0,Online App,Completed
+B0105,2026-12-10,Swiggy,Chilli Paneer,1,280.0,Online App,Completed
+B0106,2026-12-10,Swiggy,Schezwan Fried Rice,1,250.0,Online App,Completed
+B0106,2026-12-10,Swiggy,Crispy Corn,1,220.0,Online App,Completed
+B0107,2026-12-10,Dine In,Hot and Sour Soup,1,160.0,UPI,Completed
+B0108,2026-12-10,Dine In,Veg Fried Rice,2,460.0,UPI,Completed
+B0108,2026-12-10,Dine In,Crispy Corn,1,220.0,UPI,Completed
+B0109,2026-12-11,Dine In,Chicken Lollipop,2,640.0,UPI,Completed
+B0110,2026-12-11,Dine In,Chilli Paneer,2,560.0,UPI,Completed
+B0110,2026-12-11,Dine In,Chicken Manchurian Gravy,1,310.0,UPI,Completed
+B0111,2026-12-11,Swiggy,Veg Hakka Noodles,1,240.0,Online App,Completed
+B0112,2026-12-11,Swiggy,Veg Hakka Noodles,1,240.0,Online App,Completed
+B0113,2026-12-11,Zomato,Chilli Chicken,1,300.0,Online App,Completed
+B0113,2026-12-11,Zomato,Veg Manchurian,1,230.0,Online App,Completed
+B0114,2026-12-11,Take Away,Chicken Lollipop,1,320.0,Cash,Completed
+B0114,2026-12-11,Take Away,Hot and Sour Soup,1,160.0,Cash,Completed
+B0115,2026-12-11,Dine In,Chicken Hakka Noodles,2,540.0,UPI,Completed
+B0115,2026-12-11,Dine In,Chilli Paneer,1,280.0,UPI,Completed
+B0116,2026-12-11,Dine In,Chicken Lollipop,1,320.0,Card,Completed
+B0117,2026-12-11,Zomato,Veg Fried Rice,1,230.0,Online App,Completed
+B0117,2026-12-11,Zomato,Chicken Hakka Noodles,1,270.0,Online App,Completed
+B0118,2026-12-11,Dine In,Chilli Paneer,1,280.0,Card,Completed
+B0118,2026-12-11,Dine In,Veg Fried Rice,2,460.0,Card,Completed
+B0119,2026-12-11,Dine In,Crispy Corn,1,220.0,Cash,Completed
+B0119,2026-12-11,Dine In,Veg Hakka Noodles,1,240.0,Cash,Completed
+B0120,2026-12-11,Swiggy,Chilli Paneer,1,280.0,Online App,Completed
+B0120,2026-12-11,Swiggy,Veg Manchurian,1,230.0,Online App,Completed
+B0121,2026-12-12,Swiggy,Chilli Paneer,1,280.0,Online App,Completed
+B0121,2026-12-12,Swiggy,Veg Fried Rice,1,230.0,Online App,Completed
+B0121,2026-12-12,Swiggy,Chicken Manchurian Gravy,1,310.0,Online App,Completed
+B0122,2026-12-12,Take Away,Chicken Lollipop,2,640.0,UPI,Completed
+B0123,2026-12-12,Swiggy,Chilli Paneer,1,280.0,Online App,Completed
+B0124,2026-12-12,Swiggy,Fresh Lime Soda,1,90.0,Online App,Completed
+B0124,2026-12-12,Swiggy,Manchow Soup,1,170.0,Online App,Completed
+B0124,2026-12-12,Swiggy,Chilli Paneer,1,280.0,Online App,Completed
+B0125,2026-12-12,Zomato,Chilli Paneer,2,560.0,Online App,Completed
+B0125,2026-12-12,Zomato,Crispy Corn,1,220.0,Online App,Completed
+B0126,2026-12-12,Swiggy,Veg Manchurian,1,230.0,Online App,Completed
+B0126,2026-12-12,Swiggy,Veg Fried Rice,1,230.0,Online App,Completed
+B0127,2026-12-12,Zomato,Chilli Paneer,1,280.0,Online App,Completed
+B0127,2026-12-12,Zomato,Schezwan Fried Rice,1,250.0,Online App,Completed
+B0127,2026-12-12,Zomato,Crispy Corn,1,220.0,Online App,Completed
+B0128,2026-12-12,Swiggy,Crispy Corn,1,220.0,Online App,Completed
+B0128,2026-12-12,Swiggy,Chilli Chicken,1,300.0,Online App,Completed
+B0128,2026-12-12,Swiggy,Chilli Paneer,2,560.0,Online App,Completed
+B0129,2026-12-12,Zomato,Chicken Lollipop,1,320.0,Online App,Completed
+B0129,2026-12-12,Zomato,Chilli Chicken,1,300.0,Online App,Completed
+B0130,2026-12-12,Dine In,Fresh Lime Soda,1,90.0,UPI,Completed
+B0130,2026-12-12,Dine In,Chilli Paneer,1,280.0,UPI,Completed
+B0131,2026-12-12,Dine In,Crispy Corn,1,220.0,UPI,Completed
+B0131,2026-12-12,Dine In,Veg Hakka Noodles,1,240.0,UPI,Completed
+B0131,2026-12-12,Dine In,Honey Chilli Potato,1,210.0,UPI,Completed
+B0132,2026-12-12,Zomato,Chicken Lollipop,2,640.0,Online App,Completed
+B0132,2026-12-12,Zomato,Chilli Paneer,1,280.0,Online App,Completed
+B0133,2026-12-12,Dine In,Veg Fried Rice,1,230.0,UPI,Completed
+B0133,2026-12-12,Dine In,Schezwan Fried Rice,2,500.0,UPI,Completed
+B0134,2026-12-12,Dine In,Crispy Corn,1,220.0,Cash,Cancelled
+B0134,2026-12-12,Dine In,Manchow Soup,1,170.0,Cash,Cancelled
+B0134,2026-12-12,Dine In,Honey Chilli Potato,1,210.0,Cash,Cancelled
+B0135,2026-12-12,Dine In,Honey Chilli Potato,1,210.0,Card,Completed
+B0135,2026-12-12,Dine In,Veg Hakka Noodles,1,240.0,Card,Completed
+B0136,2026-12-13,Zomato,Chicken Hakka Noodles,2,540.0,Online App,Completed
+B0137,2026-12-13,Dine In,Fresh Lime Soda,1,90.0,UPI,Completed
+B0137,2026-12-13,Dine In,Chilli Chicken,1,300.0,UPI,Completed
+B0138,2026-12-13,Zomato,Veg Manchurian,1,230.0,Online App,Completed
+B0138,2026-12-13,Zomato,Chilli Chicken,1,300.0,Online App,Completed
+B0139,2026-12-13,Zomato,Veg Manchurian,1,230.0,Online App,Completed
+B0139,2026-12-13,Zomato,Chicken Lollipop,1,320.0,Online App,Completed
+B0140,2026-12-13,Swiggy,Hot and Sour Soup,1,160.0,Online App,Completed
+B0140,2026-12-13,Swiggy,Crispy Corn,1,220.0,Online App,Completed
+B0141,2026-12-13,Zomato,Chilli Paneer,1,280.0,Online App,Completed
+B0141,2026-12-13,Zomato,Crispy Corn,1,220.0,Online App,Completed
+B0142,2026-12-13,Zomato,Chicken Hakka Noodles,1,270.0,Online App,Completed
+B0142,2026-12-13,Zomato,Fresh Lime Soda,1,90.0,Online App,Completed
+B0143,2026-12-13,Swiggy,Veg Manchurian,1,230.0,Online App,Completed
+B0143,2026-12-13,Swiggy,Chicken Hakka Noodles,2,540.0,Online App,Completed
+B0143,2026-12-13,Swiggy,Hot and Sour Soup,1,160.0,Online App,Completed
+B0144,2026-12-13,Dine In,Chilli Chicken,1,300.0,Card,Completed
+B0145,2026-12-13,Swiggy,Darsaan,2,360.0,Online App,Completed
+B0146,2026-12-13,Zomato,Veg Fried Rice,1,230.0,Online App,Completed
+B0146,2026-12-13,Zomato,Honey Chilli Potato,1,210.0,Online App,Completed
+B0147,2026-12-13,Swiggy,Chilli Chicken,1,300.0,Online App,Completed
+B0148,2026-12-13,Dine In,Hot and Sour Soup,1,160.0,Card,Completed
+B0149,2026-12-13,Swiggy,Veg Fried Rice,1,230.0,Online App,Completed

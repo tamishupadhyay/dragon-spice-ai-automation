@@ -1,0 +1,191 @@
+{
+  "name": "Dragon and Spice Weekly Report",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8,
+              "triggerAtMinute": 15
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "id": "ac270582-b944-4e7d-af16-57a877450ff1",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "--query 1 (money related)\nselect\n    min(bill_date) as week_start_date,\n    max(bill_date) as week_end_date,\n    sum(net_total) filter (where transaction_status = 'Completed') as total_sales,\n    count(distinct bill_no) filter (where transaction_status = 'Completed') as completed_bills,\n    sum(net_total) filter (where payment_mode = 'Cash' and transaction_status = 'Completed') as cash,\n    sum(net_total) filter (where payment_mode = 'Card' and transaction_status = 'Completed') as card,\n    sum(net_total) filter (where payment_mode = 'UPI' and transaction_status = 'Completed') as upi,\n    sum(net_total) filter (where payment_mode = 'Online App' and transaction_status = 'Completed') as online_app,\n    sum(net_total) filter (where payment_mode = 'Banking' and transaction_status = 'Completed') as banking,\n    count(distinct bill_no) filter (where transaction_status = 'Cancelled') as cancelled_bills,\n    sum(net_total) filter (where transaction_status = 'Cancelled') as cancelled_value,\n    count(distinct bill_no) filter (where transaction_status = 'Cancelled' and payment_mode = 'Cash') as cancelled_cash_bills\nfrom sales;",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.9,
+      "position": [
+        224,
+        0
+      ],
+      "id": "b5c74475-84a0-42b2-87e7-fbc9c519e01c",
+      "name": "Money",
+      "credentials": {
+        "postgres": {
+          "id": "b8Av8ZVI11JkNZtu",
+          "name": "Postgres account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "-- query 2 (food trend related)\nselect\n\n    (select to_char(bill_date, 'FMDay')\n     from sales\n     where transaction_status = 'Completed'\n     group by to_char(bill_date, 'FMDay')\n     order by sum(net_total) desc\n     limit 1) as busiest_day,\n\n    (select to_char(bill_date, 'FMDay')\n     from sales\n     where transaction_status = 'Completed'\n     group by to_char(bill_date, 'FMDay')\n     order by sum(net_total) asc\n     limit 1) as quietest_day,\n\n    (select item_name\n     from sales\n     where transaction_status = 'Completed'\n     group by item_name\n     order by sum(qty) desc, item_name\n     limit 1) as top_dish,\n\n    (select item_name\n     from sales\n     where transaction_status = 'Completed'\n     group by item_name\n     order by sum(qty) asc, item_name\n     limit 1) as least_sold_dish;",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.9,
+      "position": [
+        448,
+        0
+      ],
+      "id": "d19e0557-9991-4703-9259-ab696dfc3770",
+      "name": "Trends",
+      "credentials": {
+        "postgres": {
+          "id": "b8Av8ZVI11JkNZtu",
+          "name": "Postgres account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "models/gemini-3-flash-preview"
+        },
+        "messages": {
+          "values": [
+            {
+              "content": "=You write a short weekly report for the owner of Dragon and Spice, a small Indian-Chinese restaurant. Use ONLY the numbers below. Do not calculate new numbers and do not invent any.\n\nWeek: {{ $('Money').item.json.week_start_date }} to {{ $('Money').item.json.week_end_date }}\nTotal sales (completed bills): Rs {{ $('Money').item.json.total_sales }}\nCompleted bills: {{ $('Money').item.json.completed_bills }}\nCash: Rs {{ $('Money').item.json.cash }}\nCard: Rs {{ $('Money').item.json.card }}\nUPI: Rs {{ $('Money').item.json.upi }}\nOnline App (Swiggy/Zomato, paid weekly by the platforms): Rs {{ $('Money').item.json.online_app }}\nBanking: Rs {{ $('Money').item.json.banking }}\nCancelled bills: {{ $('Money').item.json.cancelled_bills }}, worth Rs {{ $('Money').item.json.cancelled_value }}, of which paid in cash: {{ $('Money').item.json.cancelled_cash_bills }}\nBusiest day: {{ $('Trends').item.json.busiest_day }}\nQuietest day: {{ $('Trends').item.json.quietest_day }}\nBest-selling dish: {{ $('Trends').item.json.top_dish }}\nLeast-sold dish: {{ $('Trends').item.json.least_sold_dish }}\n\nFormat:\n- First line: Dragon and Spice weekly report, followed by the week dates.\n- Then exactly these 6 lines, each starting with an emoji: Total sales, Completed bills, Cash, Online App, Cancelled bills (with how many were cash), Busiest and quietest day. Show rupee amounts without decimals, e.g. ₹39,610.\n- Then a line \"Suggestions:\" followed by exactly 3 numbered, practical suggestions for a small restaurant owner, each under 15 words.\n- If any cancelled bills were paid in cash, the first suggestion must be to check those bills with the manager.\n- Leave one empty line after the first line, and one empty line before \"Suggestions:\".\n- Plain text only. Do not use *, # or other formatting symbols."
+            }
+          ]
+        },
+        "builtInTools": {},
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        672,
+        0
+      ],
+      "id": "12f5ca59-a968-4d70-822a-528a1b951441",
+      "name": "AI Report",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "ilua9AF2wu9AHGLH",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "chatId": "YOUR_CHAT_ID",
+        "text": "={{ $json.content.parts[0].text }}",
+        "additionalFields": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1024,
+        0
+      ],
+      "id": "a58e65cf-5896-4a21-965a-a50665831988",
+      "name": "Send to Telegram",
+      "webhookId": "461faf27-6a2e-40f9-a83a-30bcb02bc80a",
+      "credentials": {
+        "telegramApi": {
+          "id": "Sw1YjmEzk9m716xS",
+          "name": "Telegram account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Money",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Money": {
+      "main": [
+        [
+          {
+            "node": "Trends",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Trends": {
+      "main": [
+        [
+          {
+            "node": "AI Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Report": {
+      "main": [
+        [
+          {
+            "node": "Send to Telegram",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "timeSavedMode": "fixed",
+    "timezone": "Asia/Kolkata",
+    "callerPolicy": "workflowsFromSameOwner",
+    "availableInMCP": false
+  },
+  "versionId": "26f708a9-05c2-4958-8d5b-da74ba639a2b",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "5b9a172abcd28e14cec258787ded84ffc4728c5475307c4e8b27cd66b32eaaf8"
+  },
+  "nodeGroups": [],
+  "id": "OiMjPUN3WZRikVi2",
+  "tags": []
+}
