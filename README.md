@@ -176,7 +176,7 @@ No credentials are stored in this repository.
 
 ## Author
 
-**Tamish Upadhyay**
+**Tamish Upadhyay** [LinkedIn](https://www.linkedin.com/in/tamishupadhyay/) · [tamishupadhyay@gmail.com](mailto:tamishupadhyay@gmail.com)
 
 ## See also
 
